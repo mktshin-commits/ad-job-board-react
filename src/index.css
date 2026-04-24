@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Pretendard:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg-color: #F9FAFB;
+    --card-bg: #FFFFFF;
+    --primary-color: #1A365D;
+    --accent-color: #FF6B35;
+    --text-main: #0F172A;
+    --text-muted: #64748B;
+    --border-color: #E2E8F0;
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    --shadow-lg: 0 10px 25px -5px rgba(26, 54, 93, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Pretendard', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* Base View Control */
+.view-section {
+    display: flex;
+    max-width: 1300px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+    gap: 3rem;
+}
+
+.view-section.hidden {
+    display: none !important;
+}
+
+/* -- UI Components will use local scoped styles or global classnames -- */
+
+/* Tag Colors */
+.highlight-tag {
+    display: inline-block;
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+    font-weight: 800;
+    font-size: 0.8rem;
+}
+
+.tag-entry {
+    background-color: #E0F2FE;
+    color: #0284C7;
+}
+
+.tag-exp {
+    background-color: #F3E8FF;
+    color: #7E22CE;
+}
+
+.tag-urgent {
+    background-color: #FFF0ED;
+    color: var(--accent-color);
+}
+
+.tag-loc {
+    background-color: var(--bg-color);
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+}
+
+.tag-kodaa {
+    background-color: #E6F4EA;
+    color: #1E8E3E;
+    border: 1px solid #CEEAD6;
+    font-weight: 900;
+}
+
+/* Modal Shared */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+}
+
+.modal-content {
+    background: var(--card-bg);
+    width: 90%;
+    max-width: 650px;
+    max-height: 90vh;
+    border-radius: 4px;
+    padding: 3rem;
+    position: relative;
+    overflow-y: auto;
+    border-top: 5px solid var(--accent-color);
+}
